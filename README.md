@@ -21,6 +21,8 @@
 
 ## 安裝（建議用既有 `D:\paddle-env`）
 
+**PowerShell／cmd 僅安裝時需要一次。** 安裝完成後日常請雙擊 `啟動翻譯.bat`（見下方「執行」）。
+
 在 **PowerShell** 或 **cmd**：
 
 ```bat
@@ -85,11 +87,17 @@ set TARGET_LANG=zh-Hant
 
 ## 執行
 
-專案根目錄、環境已 activate：
+### 日常使用：雙擊 `啟動翻譯.bat`
 
-### 桌面操作介面（推薦）
+安裝完成後，在資源管理器中雙擊專案根目錄的 **`啟動翻譯.bat`**（或英文別名 `Start-Translate.bat`）即可開啟桌面介面。
 
-啟動中文控制台（選輸入／輸出 PDF、可選填 `GROK_API_KEY` 覆寫、繁體／简体、模型名稱、進度日誌、開始／取消）：
+啟動器會：進入本目錄 → 啟用 `D:\paddle-env` → 設定 CPU OCR 環境變數 → 執行 `python -m pdf_translate.gui`。若環境或 Python 失敗會暫停視窗方便查看錯誤。
+
+PowerShell 僅安裝時需要一次；日常不必再開終端機。
+
+### 桌面操作介面（手動指令）
+
+專案根目錄、環境已 activate 時，也可手動啟動中文控制台（選輸入／輸出 PDF、可選填 `GROK_API_KEY` 覆寫、繁體／简体、模型名稱、進度日誌、開始／取消）：
 
 ```bat
 pdf-translate-gui
