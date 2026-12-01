@@ -1,0 +1,13 @@
+# PDF translate app — install into D:\paddle-env (or any venv with PaddleOCR)
+# Core
+pymupdf>=1.24.0
+Pillow>=10.0.0
+numpy>=1.24.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+openai>=1.40.0
+
+# OCR: install paddlepaddle + paddleocr in the same env (see README).
+# Do NOT pin paddle here — use your existing D:\paddle-env packages.
+# paddlepaddle
+# paddleocr>=2.7.0

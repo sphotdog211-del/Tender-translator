@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-translate"
+version = "0.1.0"
+description = "Local PDF OCR + Grok translation with layout-preserving rebuild (翻譯 tender)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pymupdf>=1.24.0",
+  "Pillow>=10.0.0",
+  "numpy>=1.24.0",
+  "requests>=2.31.0",
+  "python-dotenv>=1.0.0",
+  "openai>=1.40.0",
+]
+
+[project.scripts]
+pdf-translate = "pdf_translate.cli:main"
+pdf-translate-gui = "pdf_translate.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
